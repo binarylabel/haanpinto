@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tekasura.com/sitemap.xml
